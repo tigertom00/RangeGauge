@@ -1,0 +1,4 @@
+package-as: RangeGauge
+
+ignore:
+  - RangeGauge.jpg

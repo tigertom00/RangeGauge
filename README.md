@@ -18,13 +18,10 @@ It scratches the same itch as classic-era range checkers like [Egnar](https://gi
 
 ## Installation
 
-Drop the `RangeGauge` folder into:
+- **With [WowUp](https://wowup.io):** choose **Get Addons**, then **Install from URL**, and paste `https://github.com/tigertom00/RangeGauge`. WowUp then keeps it up to date.
+- **By hand:** download the zip of the [latest release](https://github.com/tigertom00/RangeGauge/releases/latest) and unpack it in `World of Warcraft/_forever_/Interface/AddOns/`.
 
-```
-World of Warcraft/_forever_/Interface/AddOns/
-```
-
-Then `/reload` or relaunch the client.
+Restart the game if it's running, as it only finds new addons when it starts.
 
 ## Commands
 
